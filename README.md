@@ -1,9 +1,9 @@
 # valkyrie-scout
 An SAR fixed wing drone. Designed to be open-source, cheap, and reliable.
 
-A twin-boom pusher fixed-wing for search and rescue, built from XPS foam, carbon tube and printed PETG-CF, and flown with ArduPlane. This README is a plain-text summary so the design can be read at a glance on GitHub. The interactive 3D model and the full bill of materials live in the HTML files listed at the bottom: download one and open it in a browser.
+A twin-boom pusher fixed-wing for search and rescue, built from XPS foam, printed ribs with a thin foam skin, carbon tube and printed PETG-CF, and flown with ArduPlane. This README is a plain-text summary so the design can be read at a glance on GitHub. The interactive 3D model and the full bill of materials live in the HTML files listed at the bottom: download one and open it in a browser.
 
-*Design revision 2.0 (3D model) · BOM revision 1.99 · November 2026*
+*Design revision 2.1 (3D model) · BOM revision 2.00 · December 2026*
 
 ## At a glance
 
@@ -68,7 +68,7 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 
 ## How it goes together
 
-- **Wing:** two separate 630 mm XPS foam panels, joined at the fuselage. Ailerons are 300 × 70 mm. The wing leading edge sits 210 mm back from the nose.
+- **Wing:** two separate 630 mm panels, joined at the fuselage. Each is built from 8 printed ribs (at 0, 100, 200 … 600 and 630 mm from the root; the root rib is 5 mm thick, the others 1.3 mm) with a 3 mm Depron-style foam skin top and bottom over the full chord, a foam leading-edge strip and trailing-edge stock, then covered in Ultracote. The ribs sit exactly on both ends of the 300 × 70 mm aileron. The two carbon tubes pass through each rib. The wing leading edge sits 210 mm back from the nose.
 - **Spars:** four carbon pieces cut from 1 m stock, 695 mm each. Per wing, one Ø10 tube 45 mm behind the leading edge (16% chord) and one Ø6 rod 190 mm behind it (68% chord). Each runs 630 mm in the wing and 65 mm into the wing attach body, and is glued into its wing. A 10 mm stopper in the middle of the body splits the two sockets 65 mm + 65 mm.
 - **Wing mount (V4 CAD):** two printed parts. The wing attach body (324 × 140 × 34 mm, airfoil-shaped top, with a truss inside) sits straight on the 10 mm foam roof and holds the spar sockets. The anchor plate (324 × 120 × 8 mm, truss inside) goes inside the fuselage under the roof. Four M4 × 20 bolts (250 × 100 mm apart) go through the 5 mm attach base and the roof into heat-set inserts in the anchor. Epoxy both parts to the foam so the bolts do not crush it. Each part is too big for a 235 × 235 mm bed, so each is printed in two halves and joined.
 - **Wing retention (planned):** magnets. Each side face of the wing attach body has a 60.35 × 10.35 × 3.25 mm slot with one bar in it, and each wing root has a 96 × 20 × 5 mm printed plate recessed into the foam with one matching bar. The tubes carry the lift and the magnets only stop the wing sliding out.
@@ -79,7 +79,8 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 
 ## Open issues
 
-- Printed weight is too high. Your slice of the two attach-body halves was 275 g and 215 g (Generic PETG, 0.6 mm nozzle, 0.3 mm layers), about 490 g, and the anchor is still to add. The wing mount is likely to be 650 g or more, against a planned 1.35 kg for the whole plane. Lower the sparse infill, check the wall count, and hollow the solid 19.6 mm base under the sockets.
+- The rib wing is untested: 100 mm rib spacing relies on the full-chord foam skin, and Ultracote needs testing on a scrap of the skin foam at low iron heat (printed PETG ribs soften near 80 °C). Ribs and skin are not in the CAD yet, and the 3D model draws the ribs solid, without lightening or spar holes.
+- Printed weight is too high. Your slice of the two attach-body halves was 275 g and 215 g (Generic PETG, 0.6 mm nozzle, 0.3 mm layers), about 490 g, and the anchor is still to add. The wing mount is likely to be 650 g or more, plus about 80 g for the wing ribs, against a planned 1.35 kg for the whole plane. Lower the sparse infill, check the wall count, and hollow the solid 19.6 mm base under the sockets.
 - The V4 sockets are 65.1 mm deep and the spars go 65 mm in. Cut the spars at 693 mm or deepen the sockets to about 67 mm. Hole sizes are fixed in V4: sockets Ø10.25 and Ø6.25, bolt holes Ø4.4.
 - With the holder plate removed, the wing chord line is 132 mm above the belly instead of 140. The booms are still at 120 mm, so check the boom nodes still meet the wing and re-check the CG.
 - The anchor is 120 mm wide and the fuselage is 120 mm wide inside. Make it about 118 mm.
@@ -91,14 +92,15 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 
 ## Bill of materials, phase 1 (flight-ready fixed wing)
 
-**Grand total: $828.** Prices are the unit prices in `bom/fw-bom.html` and are estimates.
+**Grand total: $860.** Prices are the unit prices in `bom/fw-bom.html` and are estimates.
 
 **Airframe** — $175
 
 | Qty | Part | Unit | Ext | Source |
 |---|---|---|---|---|
-| 1 | XPS Foam Sheet 2″ × 4′ × 8′ | $17 | $17 | Home Depot |
+| 1 | XPS Foam Sheet 2″ × 4′ × 8′ (the wings no longer come from this sheet, so it may not be needed) | $17 | $17 | Home Depot |
 | 1 | XPS Foam Sheet 1″ × 4′ × 8′ | $12 | $12 | Home Depot |
+| 3 sheets | Depron-style foam sheet 3 mm, about 0.5 × 0.7 m each (price is an estimate) | $10 | $30 | Hobbyking |
 | 2 m | Ultracote Fluorescent Orange (HANU895) | $14/m | $28 | Horizon Hobby |
 | 0.5 m | Ultracote White (HANU870) — trim only | $10/m | $5 | Horizon Hobby |
 | 2 | Carbon Fiber Tube 10 mm OD × 8 mm ID × 1 m (booms) | $11.50 | $23 | ReadyMadeRC |
@@ -139,7 +141,7 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 
 | Qty | Part | Unit | Ext | Source |
 |---|---|---|---|---|
-| ~650 g | Polymaker PETG-CF Filament (1 kg spool) | $30/kg | $20 | Polymaker |
+| ~730 g | Polymaker PETG-CF Filament (1 kg spool) | $30/kg | $22 | Polymaker |
 
 **Hardware** — $85
 
@@ -164,7 +166,7 @@ Notes:
 - The charger ($35) and the camera ($55) are optional. Remove them for a basic build.
 - Printer requirements are not in the total: PETG-CF needs a hardened steel nozzle and an all-metal hotend. On an AnkerMake M5 that is the all-metal hotend set plus a 0.6 mm hardened steel nozzle.
 - Hot-wire bow: build it from scrap wood and nichrome if you have the materials.
-- The PETG-CF cost is pro-rated from $30/kg for about 650 g (about $20); it was 250 g before V4.
+- The PETG-CF cost is pro-rated from $30/kg for about 730 g (about $22); it was 250 g before V4. The 730 g includes about 80 g for the 16 wing ribs.
 - ArduPlane and Mission Planner are free.
 
 Phase 2, a QuadPlane VTOL add-on, would add about $165 (four lift motors and ESCs, props, outrigger brackets, and a 6S battery).

@@ -395,9 +395,9 @@ td.source a:hover { text-decoration: underline; }
       <div class="proj-label">Open-Source SAR Platform</div>
       <div class="proj-title">DIY XPS Twin-Boom Fixed-Wing</div>
     </div>
-    <div class="rev-badge">Rev 1.99 · Nov 2026</div>
+    <div class="rev-badge">Rev 2.00 · Dec 2026</div>
   </div>
-  <div class="header-meta">Bill of Materials — ArduPlane · Matek H743-SLIM · PETG-CF Structural Nodes · XPS/Oracover Airframe</div>
+  <div class="header-meta">Bill of Materials — ArduPlane · Matek H743-SLIM · PETG-CF Structural Nodes · XPS/Depron/Ultracote Airframe</div>
 </div>
 
 <!-- Filter bar -->
@@ -435,7 +435,7 @@ td.source a:hover { text-decoration: underline; }
     <td class="part-name">
       <span class="cat-tag air">Airframe</span><br>
       XPS Foam Sheet 2″ × 4′ × 8′
-      <small>Owens Corning FOAMULAR — pink/blue rigid insulation; yields both wings + fuselage sides</small>
+      <small>Owens Corning FOAMULAR — pink/blue rigid insulation; fuselage sides. The wings are no longer cut from this sheet (printed ribs + foam skin since model Rev 2.1), so check whether the fuselage still needs the 2″ thickness; if not, drop this row and the total falls by $17</small>
     </td>
     <td class="unit-price right">$17</td>
     <td class="ext-price right">$17</td>
@@ -452,6 +452,18 @@ td.source a:hover { text-decoration: underline; }
     <td class="unit-price right">$12</td>
     <td class="ext-price right">$12</td>
     <td class="source"><a href="https://www.homedepot.com" target="_blank">Home Depot</a></td>
+  </tr>
+
+  <tr data-cat="air" data-ext="30">
+    <td class="qty">3 sheets</td>
+    <td class="part-name">
+      <span class="cat-tag air">Airframe</span><br>
+      Depron-style foam sheet 3 mm, about 0.5 × 0.7 m each
+      <small>Wing skin, top and bottom, full chord (about 0.7 m² for both wings, plus waste); also usable for the leading-edge strips · price is an estimate, check before ordering</small>
+    </td>
+    <td class="unit-price right">$10</td>
+    <td class="ext-price right">$30</td>
+    <td class="source"><a href="https://hobbyking.com" target="_blank">Hobbyking</a></td>
   </tr>
 
   <tr data-cat="air" data-ext="28">
@@ -757,15 +769,15 @@ td.source a:hover { text-decoration: underline; }
   </tr>
 
   <!-- ═══════ PRINTED PARTS ═══════ -->
-  <tr data-cat="prt" data-ext="20">
-    <td class="qty">~650 g</td>
+  <tr data-cat="prt" data-ext="22">
+    <td class="qty">~730 g</td>
     <td class="part-name">
       <span class="cat-tag prt">Printed</span><br>
       Polymaker PETG-CF Filament (1 kg spool)
-      <small>Carbon-fibre filled PETG · 4–6 GPa stiffness · needs a hardened steel nozzle (0.6 mm used here) and an all-metal hotend · all structural nodes · 650 g is an estimate from your 490 g slice of the attach body plus the anchor; it was 250 g before V4</small>
+      <small>Carbon-fibre filled PETG · 4–6 GPa stiffness · needs a hardened steel nozzle (0.6 mm used here) and an all-metal hotend · all structural nodes · 730 g is an estimate: your 490 g slice of the attach body, the anchor, and about 80 g for 16 wing ribs; it was 250 g before V4</small>
     </td>
     <td class="unit-price right">$30/kg</td>
-    <td class="ext-price right">$20</td>
+    <td class="ext-price right">$22</td>
     <td class="source"><a href="https://www.polymaker.com" target="_blank">Polymaker</a></td>
   </tr>
 
@@ -947,9 +959,9 @@ td.source a:hover { text-decoration: underline; }
     <li><strong>FC price</strong> — Matek H743-SLIM V3 is ~$52 on rcdrone.top; listed as sold-out on Pyrodrone at $129, so shop around or use rcdrone.top.</li>
     <li><strong>Wing spars</strong> — full-span design: 10 mm main spar 45 mm behind the leading edge handles bending, 6 mm anti-rotation rod 190 mm behind it prevents the wing from pivoting. Both run root-to-tip (695 mm) and seat about 65 mm into the printed wing attach body on the fuselage roof, which has a 10 mm centre stopper between the two sockets. The V4 sockets are 65.1 mm deep, so cut the spars at 693 mm or deepen the sockets to about 67 mm.</li>
     <li><strong>Printer requirements (not in the total)</strong> — PETG-CF needs a hardened steel nozzle and an all-metal hotend. On an AnkerMake M5 that means the all-metal hotend set plus a 0.6 mm hardened steel nozzle; skip them if your printer already has both.</li>
-    <li><strong>Wing joint</strong> — the tubes carry the lift; magnets only stop the wing sliding out. The wing attach body now has a truss, but your slice of its two halves came to 275 g + 215 g (Generic PETG), and the anchor is still to add, so the 250 g PETG-CF budget below is too low. Plan on 650 g or more until the parts are lighter, and check the price of the extra filament.</li>
+    <li><strong>Wing joint</strong> — the tubes carry the lift; magnets only stop the wing sliding out. The wing attach body now has a truss, but your slice of its two halves came to 275 g + 215 g (Generic PETG), and the anchor is still to add, so the 250 g PETG-CF budget below is too low. Plan on about 730 g, with the 16 wing ribs, until the parts are lighter.</li>
     <li><strong>Hot-wire bow</strong> — can be built free from scrap wood + nichrome wire. Remove from BOM if you have materials.</li>
-    <li><strong>PETG-CF spool cost</strong> — pro-rated from $30/kg for about 650 g (was 250 g before V4), about $20. It still fits one 1 kg spool.</li>
+    <li><strong>PETG-CF spool cost</strong> — pro-rated from $30/kg for about 730 g (was 250 g before V4), about $22. It still fits one 1 kg spool.</li>
     <li><strong>ArduPlane free</strong> — open-source firmware, $0. Mission Planner GCS also free.</li>
     <li><strong>Eagle Scout pitch</strong> — this BOM is fundable via Rotary Club (~$500 grants), AMA Foundation or Home Depot Foundation. Donor: Central Florida county emergency management or search-and-rescue team.</li>
   </ul>
