@@ -109,7 +109,7 @@ p.small { font-size:13.5px; color:var(--fg2) }
       <div class="kicker">Open-source SAR platform · twin-boom pusher</div>
       <h1>SAR Plane 3D Overview</h1>
     </div>
-    <div class="rev">Rev 2.1 · 8 Dec 2026</div>
+    <div class="rev">Rev 2.2 · 16 Dec 2026</div>
   </header>
 
   <div class="layout">
@@ -524,7 +524,7 @@ p.small { font-size:13.5px; color:var(--fg2) }
   })();
 
   /* electronics (placement illustrative) */
-  box(138, 35, 43, M.batt, 140, P.wall + 17.5, 0);      /* Tattu 4S 5200 */
+  box(140, 42, 42, M.batt, 140, P.wall + 21, 0);      /* Upgrade Energy 4S2P 8400 Li-ion */
   box(52, 13, 32, M.elec, 300, P.wall + 6.5, 0);        /* F405 Wing */
   box(20, 8, 20, M.elec, 180, P.fuseH - P.wall - 4, 0); /* GPS under hatch */
   box(20, 6, 12, M.elec, 370, P.wall + 3, -35);         /* ELRS receiver */
@@ -605,7 +605,7 @@ p.small { font-size:13.5px; color:var(--fg2) }
     [V(P.wingLE + 150, P.wingY + nacaAt('2412', 150 / P.chord).up * P.chord, half + 260), 'Foam skin · 3 mm Depron-style, top and bottom'],
     [V(xMag, yMag - 16, half + 2.5), 'Root plate · 96 × 20 × 5, in the foam'],
     [V(xMag, yMag + 16, half - 2), 'Magnet bars · 60 × 10 × 3, one each side (X-ray foam)'],
-    [V(140, 45, 0), 'Battery · 4S 5200'],
+    [V(140, 45, 0), 'Battery · 4S 8400 Li-ion'],
     [V(300, 25, 0), 'Flight controller'],
     [V(180, P.fuseH - 14, 0), 'GPS'],
     [V(370, 20, 30), 'Telemetry + receiver'],

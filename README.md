@@ -3,7 +3,7 @@ An SAR fixed wing drone. Designed to be open-source, cheap, and reliable.
 
 A twin-boom pusher fixed-wing for search and rescue, built from XPS foam, printed ribs with a thin foam skin, carbon tube and printed PETG-CF, and flown with ArduPlane. This README is a plain-text summary so the design can be read at a glance on GitHub. The interactive 3D model and the full bill of materials live in the HTML files listed at the bottom: download one and open it in a browser.
 
-*Design revision 2.1 (3D model) · BOM revision 2.00 · December 2026*
+*Design revision 2.2 (3D model) · BOM revision 2.01 · December 2026*
 
 ## At a glance
 
@@ -74,7 +74,7 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 - **Wing retention (planned):** magnets. Each side face of the wing attach body has a 60.35 × 10.35 × 3.25 mm slot with one bar in it, and each wing root has a 96 × 20 × 5 mm printed plate recessed into the foam with one matching bar. The tubes carry the lift and the magnets only stop the wing sliding out.
 - **Motor:** mounted on a printed spine fairing epoxied to the fuselage roof. The spine starts 450 mm behind the nose, is 40 mm wide with a 2.4 mm base flange, and rises about 50 mm to the motor mount plate at the end of the fuselage.
 - **Tail:** twin Ø10 CF booms, one elevator panel between the fins with a servo at each end, rudder servos outboard of the booms.
-- **Electronics:** 4S 5200 mAh battery forward, flight controller aft of it, GPS under the roof hatch, ESC near the rear. Placement is illustrative until the first balance check.
+- **Electronics:** 4S 8400 mAh Li-ion battery forward, flight controller aft of it, GPS under the roof hatch, ESC near the rear. Placement is illustrative until the first balance check.
 - **Printing:** PETG-CF through a 0.6 mm hardened nozzle.
 
 ## Open issues
@@ -92,7 +92,7 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 
 ## Bill of materials, phase 1 (flight-ready fixed wing)
 
-**Grand total: $860.** Prices are the unit prices in `bom/fw-bom.html` and are estimates.
+**Grand total: $953.** Prices are the unit prices in `bom/fw-bom.html` and are estimates.
 
 **Airframe** — $175
 
@@ -128,14 +128,14 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 | 1 | Pitot Tube Airspeed Sensor (Matek ASPD-7002) | $18 | $18 | GetFPV |
 | 1 | RunCam Thumb Pro (or similar nano cam) | $55 | $55 | GetFPV |
 
-**Power** — $107
+**Power** — $200
 
 | Qty | Part | Unit | Ext | Source |
 |---|---|---|---|---|
-| 1 | Tattu 4S 5200 mAh 35C LiPo — XT60 | $55.99 | $56 | Pyrodrone |
+| 1 | Upgrade Energy Dark Lithium V2 4S2P 8400 mAh Li-ion — XT60 | $148.99 | $149 | Progressive RC |
 | 2 | XT60 Connector Pair (M + F) | $3 | $6 | Amazon |
 | 1 | 14 AWG Silicone Wire (1 m red + 1 m black) | $10 | $10 | Amazon |
-| 1 | iSDT Q6 Retro LiPo Charger | $35 | $35 | GetFPV |
+| 1 | iSDT Q6 Retro Charger | $35 | $35 | GetFPV |
 
 **Printed parts** — $20
 
@@ -153,10 +153,10 @@ Side view, nose left. The prop is the vertical bar behind the motor `M`.
 | 4 | Servo Extension Lead 15 cm JR (female–female) | $1 | $4 | Amazon |
 | 1 | Propeller 10 × 4.7 SF (slow-fly, pair) | $6 | $6 | Hobby shop |
 | 1 bag | 2.54 mm Dupont Pre-Crimped Wire 15 cm | $4 | $4 | Amazon |
-| 1 | LiPo Fireproof Battery Bag | $8 | $8 | Amazon |
+| 1 | Li-ion / LiPo Fireproof Battery Bag | $8 | $8 | Amazon |
 | 1 pack | Servo Horn / Arm Variety Pack (25-tooth) | $4 | $4 | Amazon |
 | 1 | Magnetic Prop Balancer | $8 | $8 | Amazon |
-| 1 | Battery Voltage Alarm (LiPo Buzzer) | $3 | $3 | Amazon |
+| 1 | Battery Voltage Alarm (Buzzer) | $3 | $3 | Amazon |
 | 1 pack | LOVIMAG Neodymium Bar Magnets 60 × 10 × 3 mm, 24-pack | $19.98 | $20 | Amazon |
 | 1 bag | M2 / M4 Heat-Set Inserts + Hex Screws Assortment | $10 | $10 | Amazon |
 
